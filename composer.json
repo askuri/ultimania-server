@@ -7,7 +7,7 @@
         "php": "^8.3",
         "ext-xml": "*",
         "laravel/framework": "^13.50.0",
-        "laravel/telescope": "^5.29.0",
+        "laravel/telescope": "^5.30.0",
         "laravel/tinker": "^3.2.0",
         "league/flysystem-sftp-v3": "^3.36.0",
         "ramsey/uuid": "^4.2."
