@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d512cac0bfd14bb9e2ce0c89d086273c",
+    "content-hash": "66a7b9a8ed316af90437adf6e6b9b8e6",
     "packages": [
         {
             "name": "brick/math",
@@ -1484,16 +1484,16 @@
         },
         {
             "name": "laravel/telescope",
-            "version": "v5.29.0",
+            "version": "v5.30.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/laravel/telescope.git",
-                "reference": "ccd60c1bca4fd7d125234f2bf8d572229ff3c44a"
+                "reference": "1a690fd7eaddeb95ed89bd9badf4451f9ecba42a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/laravel/telescope/zipball/ccd60c1bca4fd7d125234f2bf8d572229ff3c44a",
-                "reference": "ccd60c1bca4fd7d125234f2bf8d572229ff3c44a",
+                "url": "https://api.github.com/repos/laravel/telescope/zipball/1a690fd7eaddeb95ed89bd9badf4451f9ecba42a",
+                "reference": "1a690fd7eaddeb95ed89bd9badf4451f9ecba42a",
                 "shasum": ""
             },
             "require": {
@@ -1546,10 +1546,10 @@
                 "monitoring"
             ],
             "support": {
-                "source": "https://github.com/laravel/telescope/tree/v5.29.0"
+                "source": "https://github.com/laravel/telescope/tree/v5.30.0"
             },
-            "time": "2026-11-11T14:11:33+00:00",
-            "published-time": "2026-11-17T15:22:35+00:00"
+            "time": "2027-01-01T22:28:29+00:00",
+            "published-time": "2027-01-01T22:31:43+00:00"
         },
         {
             "name": "laravel/tinker",
